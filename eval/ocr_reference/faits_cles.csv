@@ -1,0 +1,17 @@
+document_id,page,fait
+proc_purge_clim_b_v1,2,25 N
+proc_purge_clim_b_v1,3,25 N
+proc_purge_clim_b_v1,3,"1,5 bar"
+proc_purge_clim_b_v1,3,"2,5 bar"
+proc_purge_clim_b_v1,2,V-P1
+proc_purge_clim_b_v1,3,A12
+proc_arret_urgence_chaud_b,1,CHAUD-B-02
+proc_arret_urgence_chaud_b,1,interrupteur d'urgence
+proc_arret_urgence_chaud_b,1,fioul
+proc_arret_urgence_chaud_b,2,vanne
+proc_arret_urgence_chaud_b,2,CO2
+proc_arret_urgence_chaud_b,2,absorbant
+proc_arret_urgence_chaud_b,2,Fuite de fioul sans feu
+proc_arret_urgence_chaud_b,3,A12
+proc_arret_urgence_chaud_b,3,B15
+proc_arret_urgence_chaud_b,3,responsable maintenance

@@ -1,0 +1,13 @@
+# Utilisateurs FICTIFS du prototype MaintiDoc (livrable 2).
+# Les groupes correspondent à la colonne groupe_acces de corpus/inventaire.csv.
+# Aucun mot de passe ici : l'identification réelle (jeton signé) est hors périmètre du livrable 2.
+utilisateurs:
+  tech_clim:
+    nom: "Technicien climatisation (fictif)"
+    groupes: [techniciens_clim]
+  tech_chaud:
+    nom: "Technicien chaudières (fictif)"
+    groupes: [techniciens_chaudieres]
+  resp_maint:
+    nom: "Responsable maintenance (fictif)"
+    groupes: [responsables]

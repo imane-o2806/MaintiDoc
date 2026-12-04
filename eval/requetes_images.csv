@@ -1,0 +1,21 @@
+requete_id,requete,photo,attendus
+R01,schéma du circuit d'eau glacée du groupe CLIM-B-02,,schema_circuit_eau_clim_b p.1
+R02,schéma du circuit frigorifique du climatiseur CLIM-A-01,,schema_circuit_frigo_clim_a p.1
+R03,schéma hydraulique et circuit fioul de la chaudière CHAUD-B-02,,schema_hydraulique_chaud_b p.1
+R04,schéma du circuit de combustion de la chaudière à gaz CHAUD-A-01,,schema_combustion_chaud_a p.1
+R05,panneau de commande avec voyants du climatiseur CLIM-A-01,,manuel_clim_a p.4 ; photo_panneau_clim_a p.1
+R06,panneau de commande avec voyants du groupe d'eau glacée CLIM-B-02,,manuel_clim_b p.4 ; photo_panneau_clim_b p.1
+R07,panneau de commande avec voyants de la chaudière gaz CHAUD-A-01,,manuel_chaud_a p.4 ; photo_panneau_chaud_a p.1
+R08,panneau de commande avec voyants de la chaudière fioul CHAUD-B-02,,manuel_chaud_b p.4 ; photo_panneau_chaud_b p.1
+R09,vanne de purge V-P1 du circuit d'eau glacée,,proc_purge_clim_b_v1 p.2 ; proc_purge_clim_b_v2 p.2
+R10,arbre de décision des codes d'alarme du CLIM-B-02,,codes_alarme_clim_b p.2
+R11,arbre de décision des codes d'alarme de la chaudière CHAUD-B-02,,codes_alarme_chaud_b p.2
+R12,enchaînement de la purge du circuit de chauffage,,proc_purge_circuit_chaud_b p.1
+R13,schéma de l'arrêt d'urgence de la chaudière fioul,,proc_arret_urgence_chaud_b p.1
+R14,séquence de démarrage du groupe d'eau glacée,,proc_demarrage_clim_b p.1
+R15,,photos/q01_clim_a.jpg,photo_panneau_clim_a p.1 ; manuel_clim_a p.4
+R16,,photos/q02_clim_b.jpg,photo_panneau_clim_b p.1 ; manuel_clim_b p.4
+R17,,photos/q03_chaud_a.jpg,photo_panneau_chaud_a p.1 ; manuel_chaud_a p.4
+R18,,photos/q04_chaud_b.jpg,photo_panneau_chaud_b p.1 ; manuel_chaud_b p.4
+R19,,photos/q05_clim_b_plaque.jpg,photo_panneau_clim_b p.1 ; manuel_clim_b p.4
+R20,,photos/q06_chaud_b.jpg,photo_panneau_chaud_b p.1 ; manuel_chaud_b p.4

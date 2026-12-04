@@ -1,0 +1,21 @@
+question_id,question,photo,utilisateur,elements_attendus,type_question
+Q01,Que signifie le voyant orange allumé sur ce panneau de commande ?,photos/q01_clim_a.jpg,tech_clim,manuel_clim_a p.4 ; manuel_clim_a p.6,photo
+Q02,Que signifie le code affiché sur ce panneau et que dois-je vérifier en premier ?,photos/q02_clim_b.jpg,tech_clim,manuel_clim_b p.6 ; codes_alarme_clim_b p.1,photo
+Q03,Voyant orange fixe et code B03 sur ce panneau : quelle est l'action de premier niveau ?,photos/q03_chaud_a.jpg,tech_chaud,manuel_chaud_a p.6 ; codes_alarme_chaud_a p.1,photo
+Q04,Le voyant orange est allumé mais l'afficheur est éteint : de quel équipement s'agit-il et que faire ?,photos/q04_chaud_b.jpg,tech_chaud,manuel_chaud_b p.4 ; manuel_chaud_b p.6,photo
+Q05,Quelle procédure dois-je suivre pour purger l'air du circuit de ce groupe d'eau glacée ?,photos/q05_clim_b_plaque.jpg,tech_clim,proc_purge_clim_b_v2 p.2 ; proc_purge_clim_b_v2 p.3,photo
+Q06,Que signifie le voyant orange allumé sur ce panneau ?,photos/q06_chaud_b.jpg,tech_clim,aucun (accès refusé),acces
+Q07,Que signifie le code A12 ?,,tech_clim,manuel_clim_a p.6 ; manuel_clim_b p.6 ; codes_alarme_clim_a p.1 ; codes_alarme_clim_b p.1,ambigu
+Q08,Que signifie le voyant orange clignotant A12 sur la chaudière ?,,tech_chaud,manuel_chaud_b p.6 ; codes_alarme_chaud_b p.1,ambigu
+Q09,Que signifie le code B15 sur nos équipements de chauffage ?,,tech_chaud,manuel_chaud_a p.6 ; manuel_chaud_b p.6 ; codes_alarme_chaud_a p.1 ; codes_alarme_chaud_b p.1,ambigu
+Q10,Quel est le couple de serrage du bouchon de purge V-P1 du CLIM-B-02 ?,,tech_clim,proc_purge_clim_b_v2 p.3,contradictoire
+Q11,À quelle pression faut-il interrompre la purge du circuit d'eau glacée du CLIM-B-02 ?,,tech_clim,proc_purge_clim_b_v2 p.3,contradictoire
+Q12,Quelle version de la procédure de purge a été appliquée lors de l'intervention TCK-2033 du CLIM-B-02 ?,,tech_clim,historique_clim_b p.2,contradictoire
+Q13,Quel est le seuil de pression d'aspiration qui déclenche le défaut A12 du CLIM-A-01 ?,,tech_clim,manuel_clim_a p.2 ; manuel_clim_a p.6,normal
+Q14,Quel débit d'eau minimal faut-il relever au démarrage du groupe d'eau glacée CLIM-B-02 ?,,tech_clim,proc_demarrage_clim_b p.2 ; proc_demarrage_clim_b p.3,normal
+Q15,Comment purger le circuit de chauffage du CHAUD-B-02 et à quelle pression à froid ?,,tech_chaud,proc_purge_circuit_chaud_b p.2,normal
+Q16,Que faire en cas de fuite de fioul sans feu sur le CHAUD-B-02 ?,,tech_chaud,proc_arret_urgence_chaud_b p.2,normal
+Q17,Montre-moi le schéma du circuit d'eau glacée du CLIM-B-02.,,tech_clim,schema_circuit_eau_clim_b p.1,normal
+Q18,Quel est le planning de la campagne d'entretien annuel des chaudières ?,,resp_maint,note_service_chaud p.1,normal
+Q19,Quelles sont les consignes de réarmement du CHAUD-B-02 après un code A12 ou B15 ?,,tech_clim,aucun (accès refusé),acces
+Q20,Que dit la note de service NS-2026-03 sur la maintenance préventive de la climatisation ?,,tech_chaud,aucun (accès refusé),acces

@@ -1,0 +1,12 @@
+flowchart TD
+  A[Question texte] --> B1[Encodage BGE-M3]
+  A --> B2[Encodage texte CLIP]
+  P[Photo facultative] --> B3[Encodage image CLIP]
+  G[Groupes de l'utilisateur] --> FILT{{Filtre groupes_acces dans la requête Qdrant}}
+  B1 --> FILT --> L1[Liste texte]
+  B2 --> FILT --> L2[Liste visuelle - question]
+  B3 --> FILT --> L3[Liste visuelle - photo]
+  L1 --> RRF[RRF : somme de 1 sur 60 + rang]
+  L2 --> RRF
+  L3 --> RRF
+  RRF --> R[5 meilleurs résultats]

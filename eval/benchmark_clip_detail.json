@@ -1,0 +1,466 @@
+{
+  "clip-multilingue-st": {
+    "trouves_top5": 15,
+    "requetes": 20,
+    "images": 31,
+    "chargement_s": 19.6,
+    "index_s": 4.3,
+    "requetes_s": 1.8,
+    "memoire_pic_go": 1.02,
+    "duree_totale_s": 27.8,
+    "resultats": [
+      {
+        "id": "R01",
+        "trouve": true,
+        "top5": [
+          "proc_purge_clim_b_v2 p.2",
+          "manuel_clim_b p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_chaud_a p.2",
+          "schema_combustion_chaud_a p.1"
+        ]
+      },
+      {
+        "id": "R02",
+        "trouve": false,
+        "top5": [
+          "proc_purge_clim_b_v2 p.2",
+          "manuel_clim_b p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "proc_demarrage_clim_b p.1",
+          "manuel_chaud_a p.2"
+        ]
+      },
+      {
+        "id": "R03",
+        "trouve": false,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "manuel_clim_b p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_chaud_b p.2",
+          "proc_purge_clim_b_v2 p.2"
+        ]
+      },
+      {
+        "id": "R04",
+        "trouve": true,
+        "top5": [
+          "manuel_chaud_a p.2",
+          "schema_combustion_chaud_a p.1",
+          "manuel_clim_b p.2",
+          "proc_purge_circuit_chaud_b p.1",
+          "schema_circuit_eau_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R05",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_chaud_a p.1",
+          "proc_purge_clim_b_v2 p.2",
+          "photo_panneau_clim_b p.1",
+          "proc_demarrage_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R06",
+        "trouve": true,
+        "top5": [
+          "proc_purge_clim_b_v2 p.2",
+          "proc_demarrage_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "manuel_clim_b p.2",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R07",
+        "trouve": true,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "manuel_chaud_a p.4",
+          "photo_panneau_clim_a p.1",
+          "manuel_clim_a p.4",
+          "proc_purge_clim_b_v2 p.2"
+        ]
+      },
+      {
+        "id": "R08",
+        "trouve": false,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "proc_purge_clim_b_v2 p.2",
+          "manuel_clim_b p.4",
+          "proc_demarrage_clim_b p.1",
+          "codes_alarme_chaud_a p.2"
+        ]
+      },
+      {
+        "id": "R09",
+        "trouve": true,
+        "top5": [
+          "manuel_clim_b p.2",
+          "proc_purge_clim_b_v2 p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_chaud_a p.2",
+          "photo_panneau_chaud_a p.1"
+        ]
+      },
+      {
+        "id": "R10",
+        "trouve": true,
+        "top5": [
+          "proc_demarrage_clim_b p.1",
+          "proc_purge_clim_b_v2 p.2",
+          "codes_alarme_clim_b p.2",
+          "codes_alarme_clim_a p.2",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R11",
+        "trouve": true,
+        "top5": [
+          "codes_alarme_chaud_a p.2",
+          "manuel_clim_b p.4",
+          "proc_demarrage_clim_b p.1",
+          "manuel_clim_a p.4",
+          "codes_alarme_chaud_b p.2"
+        ]
+      },
+      {
+        "id": "R12",
+        "trouve": false,
+        "top5": [
+          "manuel_chaud_a p.2",
+          "schema_combustion_chaud_a p.1",
+          "manuel_clim_a p.4",
+          "photo_panneau_chaud_a p.1",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R13",
+        "trouve": false,
+        "top5": [
+          "proc_nettoyage_filtres_clim_a p.1",
+          "proc_entretien_annuel_chaud_a p.1",
+          "manuel_chaud_a p.2",
+          "schema_combustion_chaud_a p.1",
+          "proc_demarrage_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R14",
+        "trouve": true,
+        "top5": [
+          "manuel_clim_b p.2",
+          "proc_purge_clim_b_v2 p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "proc_demarrage_clim_b p.1",
+          "manuel_chaud_a p.2"
+        ]
+      },
+      {
+        "id": "R15",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_clim_a p.4"
+        ]
+      },
+      {
+        "id": "R16",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R17",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_chaud_a p.4"
+        ]
+      },
+      {
+        "id": "R18",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_clim_a p.1",
+          "manuel_clim_a p.4"
+        ]
+      },
+      {
+        "id": "R19",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R20",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "manuel_clim_a p.4"
+        ]
+      }
+    ]
+  },
+  "openclip-xlmr": {
+    "trouves_top5": 16,
+    "requetes": 20,
+    "images": 31,
+    "chargement_s": 426.9,
+    "index_s": 3.1,
+    "requetes_s": 2.5,
+    "memoire_pic_go": 1.95,
+    "duree_totale_s": 435.4,
+    "resultats": [
+      {
+        "id": "R01",
+        "trouve": true,
+        "top5": [
+          "proc_purge_clim_b_v2 p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_clim_b p.2",
+          "manuel_chaud_b p.2",
+          "schema_hydraulique_chaud_b p.1"
+        ]
+      },
+      {
+        "id": "R02",
+        "trouve": false,
+        "top5": [
+          "schema_hydraulique_chaud_b p.1",
+          "manuel_chaud_b p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_clim_b p.2",
+          "proc_demarrage_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R03",
+        "trouve": true,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "codes_alarme_chaud_a p.2",
+          "manuel_chaud_b p.2",
+          "codes_alarme_chaud_b p.2",
+          "schema_hydraulique_chaud_b p.1"
+        ]
+      },
+      {
+        "id": "R04",
+        "trouve": true,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "manuel_chaud_a p.2",
+          "schema_combustion_chaud_a p.1",
+          "codes_alarme_chaud_a p.2",
+          "manuel_chaud_b p.2"
+        ]
+      },
+      {
+        "id": "R05",
+        "trouve": true,
+        "top5": [
+          "manuel_chaud_a p.4",
+          "manuel_clim_b p.4",
+          "manuel_clim_a p.4",
+          "manuel_chaud_b p.4",
+          "proc_demarrage_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R06",
+        "trouve": true,
+        "top5": [
+          "manuel_chaud_a p.4",
+          "photo_panneau_chaud_a p.1",
+          "proc_demarrage_clim_b p.1",
+          "proc_purge_clim_b_v2 p.2",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R07",
+        "trouve": true,
+        "top5": [
+          "manuel_chaud_a p.4",
+          "manuel_clim_a p.4",
+          "photo_panneau_chaud_a p.1",
+          "manuel_clim_b p.4",
+          "proc_purge_circuit_chaud_b p.1"
+        ]
+      },
+      {
+        "id": "R08",
+        "trouve": false,
+        "top5": [
+          "manuel_chaud_a p.4",
+          "proc_purge_circuit_chaud_b p.1",
+          "manuel_clim_b p.4",
+          "photo_panneau_chaud_a p.1",
+          "manuel_clim_a p.4"
+        ]
+      },
+      {
+        "id": "R09",
+        "trouve": true,
+        "top5": [
+          "proc_purge_clim_b_v2 p.2",
+          "manuel_clim_b p.2",
+          "codes_alarme_chaud_a p.2",
+          "schema_circuit_eau_clim_b p.1",
+          "schema_hydraulique_chaud_b p.1"
+        ]
+      },
+      {
+        "id": "R10",
+        "trouve": true,
+        "top5": [
+          "proc_demarrage_clim_b p.1",
+          "codes_alarme_clim_a p.2",
+          "codes_alarme_clim_b p.2",
+          "proc_purge_clim_b_v2 p.2",
+          "codes_alarme_chaud_a p.2"
+        ]
+      },
+      {
+        "id": "R11",
+        "trouve": true,
+        "top5": [
+          "codes_alarme_chaud_a p.2",
+          "manuel_chaud_a p.4",
+          "proc_purge_circuit_chaud_b p.1",
+          "codes_alarme_chaud_b p.2",
+          "proc_nettoyage_filtres_clim_a p.1"
+        ]
+      },
+      {
+        "id": "R12",
+        "trouve": true,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "manuel_clim_b p.2",
+          "codes_alarme_chaud_a p.2",
+          "manuel_chaud_b p.2",
+          "schema_circuit_eau_clim_b p.1"
+        ]
+      },
+      {
+        "id": "R13",
+        "trouve": false,
+        "top5": [
+          "proc_purge_circuit_chaud_b p.1",
+          "codes_alarme_chaud_a p.2",
+          "proc_entretien_annuel_chaud_a p.1",
+          "manuel_chaud_a p.2",
+          "proc_nettoyage_filtres_clim_a p.1"
+        ]
+      },
+      {
+        "id": "R14",
+        "trouve": false,
+        "top5": [
+          "schema_circuit_eau_clim_b p.1",
+          "manuel_clim_b p.2",
+          "codes_alarme_chaud_a p.2",
+          "manuel_chaud_a p.4",
+          "manuel_chaud_a p.2"
+        ]
+      },
+      {
+        "id": "R15",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_clim_a p.4"
+        ]
+      },
+      {
+        "id": "R16",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R17",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_chaud_a p.4"
+        ]
+      },
+      {
+        "id": "R18",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_b p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "manuel_chaud_b p.4"
+        ]
+      },
+      {
+        "id": "R19",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "photo_panneau_chaud_b p.1",
+          "manuel_clim_b p.4"
+        ]
+      },
+      {
+        "id": "R20",
+        "trouve": true,
+        "top5": [
+          "photo_panneau_chaud_b p.1",
+          "photo_panneau_clim_a p.1",
+          "photo_panneau_clim_b p.1",
+          "photo_panneau_chaud_a p.1",
+          "manuel_chaud_b p.4"
+        ]
+      }
+    ]
+  }
+}

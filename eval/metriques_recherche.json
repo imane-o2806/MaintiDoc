@@ -1,0 +1,20 @@
+{
+  "questions": 20,
+  "questions_avec_attendu": 17,
+  "questions_acces": 3,
+  "documents_interdits_renvoyes": 0,
+  "configurations": {
+    "texte": {
+      "libelle": "texte seul (BGE-M3)",
+      "top5_trouves": 16,
+      "recall_at_5": 0.941,
+      "mrr_at_10": 0.721
+    },
+    "multimodal": {
+      "libelle": "texte + images (RRF)",
+      "top5_trouves": 12,
+      "recall_at_5": 0.706,
+      "mrr_at_10": 0.338
+    }
+  }
+}

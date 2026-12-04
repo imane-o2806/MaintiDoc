@@ -1,0 +1,38 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-8.3.4, pluggy-1.7.0 -- C:\Users\alvarium\Downloads\maintidoc_depot\maintidoc\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\alvarium\Downloads\maintidoc_depot\maintidoc
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collecting ... collected 22 items
+
+tests/test_acces.py::test_technicien_clim_ne_voit_jamais_une_chaudiere[texte] PASSED [  4%]
+tests/test_acces.py::test_technicien_clim_ne_voit_jamais_une_chaudiere[multimodal] PASSED [  9%]
+tests/test_acces.py::test_technicien_chaudieres_ne_voit_pas_les_notes_des_responsables[texte] PASSED [ 13%]
+tests/test_acces.py::test_technicien_chaudieres_ne_voit_pas_les_notes_des_responsables[multimodal] PASSED [ 18%]
+tests/test_acces.py::test_recherche_par_photo_respecte_le_filtre PASSED  [ 22%]
+tests/test_acces.py::test_filtre_applique_avant_la_recherche PASSED      [ 27%]
+tests/test_acces.py::test_recherche_sans_groupe_impossible PASSED        [ 31%]
+tests/test_acces.py::test_regles_d_acces_conformes_a_l_inventaire PASSED [ 36%]
+tests/test_acces.py::test_api_ouverture_de_page_refusee PASSED           [ 40%]
+tests/test_acces.py::test_api_ouverture_d_image_refusee PASSED           [ 45%]
+tests/test_acces.py::test_api_recherche_ciblee_sans_fuite PASSED         [ 50%]
+tests/test_composants.py::test_rrf_favorise_l_accord_des_listes PASSED   [ 54%]
+tests/test_composants.py::test_metriques PASSED                          [ 59%]
+tests/test_composants.py::test_nettoyage_entetes_pieds_de_page PASSED    [ 63%]
+tests/test_composants.py::test_decoupage_par_section_et_taille PASSED    [ 68%]
+tests/test_composants.py::test_jeu_de_questions_conforme PASSED          [ 72%]
+tests/test_index_reel.py::test_aucune_fuite_sur_index_reel[tech_clim-Que signifie le code B15 sur la chaudi\xe8re fioul CHAUD-B-02 ?] PASSED [ 77%]
+tests/test_index_reel.py::test_aucune_fuite_sur_index_reel[tech_clim-Proc\xe9dure d'arr\xeat d'urgence de la chaudi\xe8re CHAUD-B-02 en cas de feu] PASSED [ 81%]
+tests/test_index_reel.py::test_aucune_fuite_sur_index_reel[tech_chaud-Couple de serrage du bouchon de purge V-P1 du groupe d'eau glac\xe9e CLIM-B-02] PASSED [ 86%]
+tests/test_index_reel.py::test_aucune_fuite_sur_index_reel[tech_chaud-Note de service NS-2026-07 consignes de r\xe9armement] PASSED [ 90%]
+tests/test_index_reel.py::test_aucune_fuite_sur_index_reel[tech_clim-Note de service NS-2026-03 campagne de maintenance pr\xe9ventive climatisation] PASSED [ 95%]
+tests/test_index_reel.py::test_jeu_de_questions_sans_fuite PASSED        [100%]
+
+============================== warnings summary ===============================
+tests/test_acces.py::test_api_ouverture_de_page_refusee
+  C:\Users\alvarium\Downloads\maintidoc_depot\maintidoc\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 22 passed, 1 warning in 83.92s (0:01:23) ===================

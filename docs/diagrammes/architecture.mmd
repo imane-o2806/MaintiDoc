@@ -1,0 +1,25 @@
+flowchart TB
+  subgraph ING["Ingestion (scripts/ingest.py)"]
+    INV[inventaire.csv] --> EXT[PyMuPDF : texte, tableaux, figures]
+    EXT --> OCR[OCR Tesseract pour pdf_scanne]
+    EXT --> DEC[Découpage par section]
+    OCR --> DEC
+  end
+  DEC --> EL[(Éléments + métadonnées)]
+  EXT --> ORI[(MinIO : figures, photos, pages)]
+  EL --> PG[(PostgreSQL)]
+  EL --> BGE[BGE-M3]
+  ORI --> CLIP[Encodeur CLIP multilingue]
+  BGE --> QT[(Qdrant : maintidoc_texte)]
+  CLIP --> QI[(Qdrant : maintidoc_images)]
+  subgraph REC["Recherche (POST /search)"]
+    U[Utilisateur + groupes] --> F[Filtre de groupes]
+    Q[Question + photo] --> F
+    F --> QT
+    F --> QI
+    QT --> RRF[Fusion RRF k=60]
+    QI --> RRF
+    RRF --> TOP[Top 5 : document, page, type, extrait, score]
+  end
+  TOP --> API[FastAPI] --> UI[Streamlit]
+  API -->|contrôle d'accès| ORI

@@ -1,0 +1,25 @@
+# Versions figées (livrable 2). Python 3.11 ou 3.12 recommandé.
+# NB : ces versions n'ont pas pu être installées ni testées dans l'environnement de rédaction ;
+# elles sont à valider par « pip install -r requirements.txt » sur votre machine (cf. README).
+PyMuPDF==1.24.14
+Pillow==10.4.0
+numpy==1.26.4
+PyYAML==6.0.2
+python-dotenv==1.0.1
+pytesseract==0.3.13
+easyocr==1.7.2
+torch==2.6.0
+sentence-transformers==3.3.1
+open_clip_torch==2.29.0
+qdrant-client==1.12.1
+minio==7.2.12
+psycopg[binary]==3.2.3
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.20
+httpx==0.28.1
+streamlit==1.40.2
+psutil==6.1.0
+pytest==8.3.4
+playwright==1.49.1
+reportlab==4.2.5
